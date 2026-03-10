@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body{
+    background-image: url(/images/forest\ background.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+
+#logo{
+    margin-top: 20px;
+    margin-left: 28px;
+    font-family: "Raleway", sans-serif;
+    font-size:x-large;
+    color: white   
+} 
+
+#center{
+    border: 3px solid red;
+   font-family: "Raleway", sans-serif;
+   padding-top: 3%;
+    font-size: 35px;
+    color: white ;
+    margin: 200px;
+    text-align: center;
+    margin-top: 190px;
+    margin-bottom: 220px;
+
+}
+
+div h1{
+    font-weight: 400;
+    margin-bottom: 3%;
+    
+}
+
+div p{
+     font-family: "Raleway", sans-serif;
+     font-size: 70%;
+}
+
+
+a{
+    color:white
+}
+
+hr{
+    width: 207px;
+   margin: auto;
+    margin-bottom: 2%;
+}
+
+footer{
+    border: 3px solid red;
+    padding-left: 2%;
+    color: white;
+     font-family: "Raleway", sans-serif;
+}
