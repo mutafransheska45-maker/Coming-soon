@@ -1,63 +1,93 @@
 *{
     margin: 0;
     padding: 0;
-}
-
+ }
 
 body{
-    background-image: url(/images/forest\ background.jpg);
-    background-position: center;
-    background-size: cover;
-    height: 100vh;
+    background-image: url(images/forestbridge2.jpg);
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size:cover;
+     width: 100vw;
+     height: 100vh;
 }
-
-
-#logo{
-    margin-top: 20px;
-    margin-left: 28px;
+ 
+.div1{
+    color: white;
     font-family: "Raleway", sans-serif;
-    font-size:x-large;
-    color: white   
-} 
-
-#center{
-    border: 3px solid red;
-   font-family: "Raleway", sans-serif;
-   padding-top: 3%;
-    font-size: 35px;
-    color: white ;
-    margin: 200px;
-    text-align: center;
-    margin-top: 190px;
-    margin-bottom: 220px;
-
+    font-size: 32px;
+    padding: 16px 27px;
 }
 
-div h1{
-    font-weight: 400;
-    margin-bottom: 3%;
+.div2{
+    position: absolute;
+    top: 39%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    /* justify-content: center; */
     
 }
 
-div p{
-     font-family: "Raleway", sans-serif;
-     font-size: 70%;
+.coming{
+    font-weight: 405;
+    margin-bottom: 23px;
+    font-size: 72px;
+     position: relative;
+  animation-name: updown;
+  animation-duration: 0.5s;  
+  /* animation-delay: 0s; */
+  animation-fill-mode: normal; 
+
 }
 
-
-a{
-    color:white
+@keyframes updown {
+  from {top: -100px;}
+  to {top: 0px;}
 }
 
-hr{
-    width: 207px;
+.hr{
+    width: 205px;
    margin: auto;
-    margin-bottom: 2%;
+    margin-bottom: 24px;
+    border: 0;
+    border-top: 1px solid #8f8585;
 }
 
-footer{
-    border: 3px solid red;
-    padding-left: 2%;
+.days{
+    font-size: 20px;
+}
+
+.div3{
+    /* border: 2px solid pink; */
+    position: absolute;
+    bottom: 14px;
+    left: 27px;
+    font-size: 17px;
     color: white;
      font-family: "Raleway", sans-serif;
+
 }
+
+a{ 
+    color:white;
+}
+
+
+ @media all and (max-width: 500px){
+ 
+.coming{
+    font-size: 50px;
+    width: 100%;
+
+ }
+ .soon{
+    display:grid;
+     padding-right: 47px;
+ }
+
+
+ }
+
+
